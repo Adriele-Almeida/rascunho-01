@@ -1,1 +1,420 @@
-rascunho
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capa - Guia Prático Instagram 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            margin: 0;
+            min-height: 100%;
+            background: #F5F3F0;
+        }
+
+        body {
+            padding: 12px 0;
+            overflow-x: hidden;
+            overflow-y: auto;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .viewport-wrapper {
+            position: relative;
+            flex: 0 0 auto;
+        }
+        
+        .slide-container {
+            width: 794px;
+            height: 1123px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            transform-origin: top left;
+            background: linear-gradient(135deg, #FAF9F7 0%, #F5F3F0 100%);
+            overflow: hidden;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+        }
+        
+        .bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 794px;
+            height: 1123px;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234A4A4A' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4h-4z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .decorative-line {
+            position: absolute;
+            width: 1px;
+            height: 300px;
+            background: linear-gradient(to bottom, transparent, #8B7355, transparent);
+            opacity: 0.4;
+        }
+        
+        .decorative-line-1 {
+            top: 100px;
+            left: 714px;
+        }
+        
+        .decorative-line-2 {
+            top: 150px;
+            left: 694px;
+        }
+        
+        .main-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 794px;
+            height: 1123px;
+            padding: 60px 80px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            height: 40px;
+            margin-bottom: 240px;
+        }
+        
+        .author-name {
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 500;
+            color: #8B7355;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: #8B7355;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 16px;
+        }
+        
+        .title-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            flex: 1;
+        }
+        
+        .title-container {
+            width: 600px;
+        }
+        
+        .main-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 58px;
+            font-weight: 700;
+            color: #2C2C2C;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            letter-spacing: -0.01em;
+        }
+        
+        .title-highlight {
+            color: #8B7355;
+            font-style: italic;
+            position: relative;
+        }
+        
+        .title-highlight::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #8B7355;
+            opacity: 0.3;
+        }
+        
+        .subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 20px;
+            font-weight: 300;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 50px;
+            max-width: 500px;
+        }
+        
+        .visual-elements {
+            position: absolute;
+            left: 514px;
+            top: 200px;
+            width: 200px;
+            height: 400px;
+            pointer-events: none;
+        }
+        
+        .abstract-shape {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            border: 2px solid #8B7355;
+            border-radius: 50%;
+            opacity: 0.1;
+            top: 0;
+            left: 50px;
+        }
+        
+        .abstract-shape-2 {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background: #8B7355;
+            border-radius: 50%;
+            opacity: 0.05;
+            top: 50px;
+            left: 70px;
+        }
+        
+        .stats-container {
+            display: flex;
+            gap: 60px;
+            margin-top: 20px;
+        }
+        
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .stat-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 36px;
+            font-weight: 700;
+            color: #2C2C2C;
+        }
+        
+        .stat-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 11px;
+            color: #8B7355;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.2;
+            width: 140px;
+        }
+        
+        .content-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-top: auto;
+            margin-bottom: 40px;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 18px 36px;
+            background: #2C2C2C;
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            font-weight: 500;
+            border-radius: 6px;
+            cursor: default;
+        }
+        
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 25px;
+            border-top: 1px solid rgba(139, 115, 85, 0.2);
+        }
+        
+        .footer-left {
+            font-family: 'Inter', sans-serif;
+            font-size: 11px;
+            color: #666;
+            letter-spacing: 0.5px;
+        }
+        
+        .footer-right {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-icon {
+            width: 32px;
+            height: 32px;
+            border: 1px solid rgba(139, 115, 85, 0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8B7355;
+            font-size: 12px;
+            background: white;
+        }
+        
+        .decorative-dot {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #8B7355;
+            border-radius: 50%;
+        }
+        
+        .decorative-dot-1 { top: 200px; left: 60px; }
+        .decorative-dot-2 { top: 225px; left: 60px; }
+        .decorative-dot-3 { top: 250px; left: 60px; }
+        
+        .side-nav {
+            position: absolute;
+            left: 756px;
+            top: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .nav-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(139, 115, 85, 0.3);
+        }
+        
+        .nav-dot.active {
+            background: #8B7355;
+            transform: scale(1.2);
+        }
+
+        .ig-icon-float {
+            position: absolute;
+            left: 684px;
+            top: 840px;
+        }
+    </style>
+</head>
+<body>
+<div class="viewport-wrapper" id="viewportWrapper">
+<div class="slide-container" id="slideContainer">
+<div class="bg-pattern"></div>
+<div class="decorative-line decorative-line-1"></div>
+<div class="decorative-line decorative-line-2"></div>
+<div class="decorative-dot decorative-dot-1"></div>
+<div class="decorative-dot decorative-dot-2"></div>
+<div class="decorative-dot decorative-dot-3"></div>
+<div class="visual-elements">
+<div class="abstract-shape"></div>
+<div class="abstract-shape-2"></div>
+</div>
+<div class="main-content">
+<div class="header">
+<div class="author-name">ADRIELE ALMEIDA</div>
+<div class="logo-container">
+<div class="logo-icon">
+<i class="fas fa-chart-line"></i>
+</div>
+</div>
+</div>
+<div class="title-section">
+<div class="title-container">
+<h1 class="main-title">
+Guia prático sobre como vender no Instagram no <span class="title-highlight">segundo semestre de 2026</span>
+</h1>
+<p class="subtitle">
+Estratégias atualizadas para transformar seu perfil em uma ferramenta de negócios eficiente
+</p>
+<div class="stats-container">
+<div class="stat-item">
+<span class="stat-number">20+</span>
+<span class="stat-label">Anos de experiência</span>
+</div>
+<div class="stat-item">
+<span class="stat-number">5</span>
+<span class="stat-label">Anos em marketing digital</span>
+</div>
+<div class="stat-item">
+<span class="stat-number">200+</span>
+<span class="stat-label">Robôs ativos</span>
+</div>
+</div>
+</div>
+</div>
+<div class="content-section">
+<div class="cta-button" aria-label="Elemento visual da capa">
+<span>Começar a ler</span>
+<i class="fas fa-arrow-right"></i>
+</div>
+</div>
+<div class="ig-icon-float">
+<div class="social-icon">
+<i class="fab fa-instagram"></i>
+</div>
+</div>
+<div class="footer">
+<div class="footer-left">Estrategista Digital • Designer Gráfica • Marketing de Conteúdo</div>
+<div class="footer-right">
+<div class="social-icon"><i class="fab fa-linkedin-in"></i></div>
+<div class="social-icon"><i class="fab fa-twitter"></i></div>
+<div class="social-icon"><i class="fab fa-facebook-f"></i></div>
+</div>
+</div>
+</div>
+<div class="side-nav">
+<div class="nav-dot active"></div>
+<div class="nav-dot"></div>
+<div class="nav-dot"></div>
+<div class="nav-dot"></div>
+</div>
+</div>
+</div>
+<script>
+(function () {
+    const BASE_WIDTH = 794;
+    const BASE_HEIGHT = 1123;
+    const page = document.getElementById("slideContainer");
+    const wrapper = document.getElementById("viewportWrapper");
+
+    function fitPage() {
+        const availableWidth = Math.max(280, window.innerWidth - 24);
+        const scale = Math.min(1, availableWidth / BASE_WIDTH);
+        page.style.transform = `scale(${scale})`;
+        wrapper.style.width = `${BASE_WIDTH * scale}px`;
+        wrapper.style.height = `${BASE_HEIGHT * scale}px`;
+    }
+
+    fitPage();
+    window.addEventListener("resize", fitPage, { passive: true });
+})();
+</script>
+</body>
+</html>
